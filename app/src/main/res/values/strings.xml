@@ -1,4 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">topPlaygroundXML</string>
-    <string name="hello_world">Привет мир!</string>
+    <string name="app_name">Spaceflight News</string>
+
+    <!-- Bottom Navigation -->
+    <string name="title_articles">Articles</string>
+    <string name="title_favorites">Favorites</string>
+
+    <!-- Favorites Screen -->
+    <string name="empty_favorites">You have no favorite articles yet.</string>
+
+    <!-- Article Item -->
+    <string name="favorite_button_desc">Add or remove from favorites</string>
+
+    <!-- Detail Screen -->
+    <string name="open_in_browser">Read Full Article in Browser</string>
+
+    <!-- Error Messages -->
+    <string name="error_message">Error: %s</string>
+
+    <!-- Date Formats -->
+    <string name="date_format_input" translatable="false">yyyy-MM-dd\'T\'HH:mm:ss.SSS\'Z\'</string>
+    <string name="date_format_output" translatable="false">MMMM dd, yyyy</string>
+
 </resources>
